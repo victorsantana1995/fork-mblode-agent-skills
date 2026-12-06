@@ -1,0 +1,21 @@
+{
+  "name": "fork-mblode-agent-skills",
+  "owner": {
+    "name": "victorsantana1995"
+  },
+  "metadata": {
+    "description": "mblode agent-skills (fork): só a agents-md",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "agents-md",
+      "description": "Audit and migrate agent instruction files to AGENTS.md",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/agents-md"
+      ]
+    }
+  ]
+}
